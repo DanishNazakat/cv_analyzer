@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV Analyzer & Job Tracker - Signup</title>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <style>
+    /* Prevent any scroll bars */
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      overflow: hidden; /* Completely hides scroll bars */
+    }
+
+    /* Modern Gradient Background - Professional blue-cyan theme */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+    }
+
+    /* Container for the form - Ultra-compact to fit perfectly */
+    .signup-container {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(15px);
+      border-radius: 20px;
+      padding: 25px; /* Very compact padding */
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+      max-width: 350px; /* Smaller width */
+      width: 90%;
+      text-align: center;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      height: auto; /* Auto height to fit content */
+      max-height: 85vh; /* Ensures it never exceeds viewport */
+    }
+
+    .logo {
+      margin-bottom: 10px;
+      font-size: 2rem; /* Smaller logo */
+      color: #ffffff;
+    }
+
+    h2 {
+      margin-bottom: 15px;
+      font-size: 1.8rem; /* Smaller heading */
+      font-weight: 400;
+      color: #ffffff;
+      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Input Styling - Compact */
+    input[type="text"], input[type="email"], input[type="password"] {
+      width: 100%;
+      padding: 12px; /* Reduced padding */
+      margin: 8px 0;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff;
+      font-size: 0.95rem; /* Slightly smaller font */
+      outline: none;
+      transition: all 0.3s ease;
+    }
+
+    input::placeholder {
+      color: rgba(255, 255, 255, 0.8);
+    }
+
+    input:focus {
+      background: rgba(255, 255, 255, 0.2);
+      border-color: rgba(255, 255, 255, 0.6);
+      box-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
+    }
+
+    /* Button Styling - Compact */
+    button {
+      width: 100%;
+      padding: 12px; /* Reduced padding */
+      margin-top: 15px;
+      border: none;
+      border-radius: 10px;
+      background: linear-gradient(45deg, #2196f3, #21cbf3);
+      color: #fff;
+      font-size: 1rem; /* Smaller font */
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 5px 20px rgba(33, 150, 243, 0.4);
+    }
+
+    button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(33, 150, 243, 0.6);
+    }
+
+    /* Responsive Design - Ensures no scroll on small screens */
+    @media (max-width: 480px) {
+      .signup-container {
+        padding: 15px; /* Minimal padding on mobile */
+        margin: 5px;
+        max-width: 300px;
+      }
+      h2 {
+        font-size: 1.5rem;
+      }
+      .logo {
+        font-size: 1.8rem;
+      }
+      input {
+        padding: 10px;
+        font-size: 0.9rem;
+      }
+      button {
+        padding: 10px;
+        font-size: 0.95rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="signup-container">
+    <div class="logo">📄🔍</div>
+    <h2>Join CV Analyzer & Job Tracker</h2>
+    <input type="text" id="Fname" placeholder="First Name"><br>
+    <input type="text" id="Lname" placeholder="Last Name"><br>
+    <input type="email" id="Email" placeholder="Email"><br>
+    <input type="password" id="Password" placeholder="Password"><br>
+    <button id="submitBtn">Signup</button>
+  </div>
+  
+  <script src="app.js"></script>
+</body>
+</html>
